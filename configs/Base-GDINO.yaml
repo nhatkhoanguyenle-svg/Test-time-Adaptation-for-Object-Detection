@@ -1,0 +1,10 @@
+# -*- coding: utf-8 -*-
+PRETRINEDMODEL:
+  ARCHITECTURE: "GDINO"
+  TYPE: 'swinB'
+  # PER_CLASS_TEST: False
+  # USE_DINO_TYPE_FILTER: False
+INPUT:
+  PRETRINEDMODEL:
+    MIN_SIZE_TEST: 600 # keep the same with faster rcnn
+VERSION: 2

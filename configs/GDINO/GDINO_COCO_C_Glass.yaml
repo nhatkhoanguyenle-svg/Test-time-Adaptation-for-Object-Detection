@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+_BASE_: "../Base-GDINO.yaml"
+PRETRINEDMODEL:
+  TEST_THRESHOLD: 0.2
+DATASETS:
+  TEST: ("coco_glass_blur",)
+TEST:
+  EVALUATOR: "COCOeval"
+OUTPUT_DIR: "./output/coco_glass_blur/"

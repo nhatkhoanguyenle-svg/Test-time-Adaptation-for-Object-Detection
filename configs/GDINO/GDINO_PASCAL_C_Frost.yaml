@@ -1,0 +1,9 @@
+# -*- coding: utf-8 -*-
+_BASE_: "../Base-GDINO.yaml"
+PRETRINEDMODEL:
+  TEST_THRESHOLD: 0.2
+DATASETS:
+  TEST: ("PASCAL_frost",)
+TEST:
+  EVALUATOR: "VOCeval"
+OUTPUT_DIR: "./output/PASCAL_frost/"

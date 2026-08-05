@@ -1,0 +1,7 @@
+# -*- coding: utf-8 -*-
+_BASE_: "../Base-GDINO.yaml"
+DATASETS:
+  TEST: ("cityval",)
+TEST:
+  EVALUATOR: "VOCeval"
+OUTPUT_DIR: "./output/cityscape/"
