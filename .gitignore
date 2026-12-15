@@ -1,0 +1,12 @@
+data/
+checkpoints
+outputs
+logs
+*.pth
+*.pt
+*ckpt
+*.ckpt
+*.bin
+*.safetensors
+__pycache__/
+.venv/
