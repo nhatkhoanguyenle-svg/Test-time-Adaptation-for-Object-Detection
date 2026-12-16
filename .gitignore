@@ -1,0 +1,14 @@
+/data/
+/weights/
+/outputs/
+/third_party/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.env
+*.so
